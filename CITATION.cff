@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use NanoTime in your research, please cite this software."
+type: software
+title: NanoTime
+authors:
+  - family-names: Miller-Michlits
+    given-names: Alexander
+    orcid: "https://orcid.org/0009-0001-9079-7548"
+    affiliation: "Medical University of Innsbruck"
+version: "0.3.0"
+date-released: 2026-08-12
+commit: "82733a54bceb9e65e5050a5de0e7418d09a35fa7"
+license: MIT
+repository-code: "https://github.com/AlexanderM-M/NanoTime"
+url: "https://github.com/AlexanderM-M/NanoTime"
+abstract: >-
+  NanoTime reconstructs Oxford Nanopore sequencing timelines from read
+  timestamps and durations in BAM files. It splits alignments into cumulative
+  or non-overlapping subsets by elapsed time or sequencing yield.
+keywords:
+  - Oxford Nanopore
+  - sequencing time
+  - sequencing yield
+  - BAM
